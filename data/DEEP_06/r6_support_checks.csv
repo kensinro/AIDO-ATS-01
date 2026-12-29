@@ -1,0 +1,11 @@
+phase,quota,n,observed_alert_min,observed_alert_max,observed_delta_min,observed_delta_max,max_displacement
+selection,0,1152,0,20,-17,20,20
+selection,5,1152,0,20,-13,15,15
+selection,10,1152,0,20,-9,10,10
+selection,15,1152,0,20,-5,5,5
+selection,20,1152,0,20,0,0,0
+test,0,1152,0,20,-16,20,20
+test,5,1152,0,20,-14,15,15
+test,10,1152,0,20,-10,10,10
+test,15,1152,0,20,-5,5,5
+test,20,1152,0,20,0,0,0

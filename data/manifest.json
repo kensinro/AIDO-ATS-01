@@ -1,0 +1,369 @@
+[
+  {
+    "target": "R5/splits.csv",
+    "sha256": "6ee08f4d04ae31319964da5639b615ae4d81e70c74d94b40293619ef9d40ef4f",
+    "bytes": 205139,
+    "encoding": "gzip",
+    "sources": [
+      "data/R5/splits.csv.gz"
+    ]
+  },
+  {
+    "target": "R5/displacement.csv",
+    "sha256": "d7622c0cd712dfc77c88b343014e451bf5db3ffb782c0f4c2bb499a83ff998ee",
+    "bytes": 354350,
+    "encoding": "gzip",
+    "sources": [
+      "data/R5/displacement.csv.gz"
+    ]
+  },
+  {
+    "target": "R5/trials.csv",
+    "sha256": "cffcde798518d5e29109435e1dbe7ee40fa78f05331666782a3d99ace54d1cf2",
+    "bytes": 828392,
+    "encoding": "gzip",
+    "sources": [
+      "data/R5/trials.csv.gz"
+    ]
+  },
+  {
+    "target": "R5/query_trace.csv",
+    "sha256": "a8c4bb0c3efbe30fce5e35ca9f7a0657669eb3527303767df98bb1169eece188",
+    "bytes": 13008339,
+    "encoding": "gzip",
+    "sources": [
+      "data/R5/query_trace.csv.gz.part01",
+      "data/R5/query_trace.csv.gz.part02",
+      "data/R5/query_trace.csv.gz.part03",
+      "data/R5/query_trace.csv.gz.part04",
+      "data/R5/query_trace.csv.gz.part05"
+    ]
+  },
+  {
+    "target": "R5/summary.csv",
+    "sha256": "27db70f7874f9138a6a1393671809a1dd471b3d3dbd30b8efd6de15f9ade22b7",
+    "bytes": 5962,
+    "encoding": "raw",
+    "sources": [
+      "data/R5/summary.csv"
+    ]
+  },
+  {
+    "target": "R5/regression_results.csv",
+    "sha256": "d6cbafee14da1328b08cb52f2bdf09c279e0277af7ab991731f20e31916dfa6c",
+    "bytes": 430,
+    "encoding": "raw",
+    "sources": [
+      "data/R5/regression_results.csv"
+    ]
+  },
+  {
+    "target": "R6/decisions.csv",
+    "sha256": "489cdf9fdb4b3f34be2536a231864c1b3ca8da917eefcd1624322e700b438b8e",
+    "bytes": 2361,
+    "encoding": "raw",
+    "sources": [
+      "data/R6/decisions.csv"
+    ]
+  },
+  {
+    "target": "R6/splits.csv",
+    "sha256": "b0c4411caf312f5b6f2e6a9999dbd602360b450212bfa83d67be9e7abf59cf8b",
+    "bytes": 1189248,
+    "encoding": "gzip",
+    "sources": [
+      "data/R6/splits.csv.gz.part01",
+      "data/R6/splits.csv.gz.part02",
+      "data/R6/splits.csv.gz.part03",
+      "data/R6/splits.csv.gz.part04"
+    ]
+  },
+  {
+    "target": "R6/trials.csv",
+    "sha256": "a3fa5dc371527880518b7e7e0bb3282cf21deec05a3ed1a7cc9c01aad9833b2b",
+    "bytes": 1659297,
+    "encoding": "gzip",
+    "sources": [
+      "data/R6/trials.csv.gz"
+    ]
+  },
+  {
+    "target": "R6/regression_results.csv",
+    "sha256": "119e665192eebae5397d33fde0743dd54a70483fc308e98decffdaaff4c806e1",
+    "bytes": 311,
+    "encoding": "raw",
+    "sources": [
+      "data/R6/regression_results.csv"
+    ]
+  },
+  {
+    "target": "R8/replay.json",
+    "sha256": "51ebffd4a929cdc93fe01434aa9f61a1b3914f10363da0e2fa00fdae2c055206",
+    "bytes": 2247,
+    "encoding": "raw",
+    "sources": [
+      "data/R8/replay.json"
+    ]
+  },
+  {
+    "target": "R9/planning.csv",
+    "sha256": "8e8479abf75daa55751e73e293a6487a608c050a04002de609706772bb54ea29",
+    "bytes": 444,
+    "encoding": "raw",
+    "sources": [
+      "data/R9/planning.csv"
+    ]
+  },
+  {
+    "target": "DEEP_12/policy_comparison.csv",
+    "sha256": "38b1c110bc711757afa02e63750f06cbf5123576612867276859fb88f31c0442",
+    "bytes": 1042,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_12/policy_comparison.csv"
+    ]
+  },
+  {
+    "target": "DEEP_12/utility_decomposition.csv",
+    "sha256": "5d3bd0697da6bba5c694a28f54a9ae0b8a79bd95cef3a9c4ca24c5c666188ad3",
+    "bytes": 248,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_12/utility_decomposition.csv"
+    ]
+  },
+  {
+    "target": "DEEP_12/outer_context_quota_metrics.csv",
+    "sha256": "82b98d0fa39a6201ae04a8c5e403d364770da73565f5d7b56f19192843901f74",
+    "bytes": 30618,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_12/outer_context_quota_metrics.csv"
+    ]
+  },
+  {
+    "target": "DEEP_12/selected_contexts.csv",
+    "sha256": "f70d4a4e9aedec05353defa64083c4aeda565f72a155abf88f3d7289a91e2c28",
+    "bytes": 6794,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_12/selected_contexts.csv"
+    ]
+  },
+  {
+    "target": "DEEP_03/threshold_sensitivity.csv",
+    "sha256": "28a2e8e0e750c8cbde7a5c630793b42a9245af8dc054823695cd019bc657fcf4",
+    "bytes": 2720,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_03/threshold_sensitivity.csv"
+    ]
+  },
+  {
+    "target": "DEEP_03/baseline_failure_margins.csv",
+    "sha256": "29a7f9f9d2461ce990bfc3e39b9217f35a2154cecf6b93ab27d3ec946dc1de1a",
+    "bytes": 1735,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_03/baseline_failure_margins.csv"
+    ]
+  },
+  {
+    "target": "DEEP_03/fixed_quota_feasibility.csv",
+    "sha256": "591b2f21c972f5ac9529d3d34b65d3efb90d4aedcffa5d8ea55540dbade3dbc2",
+    "bytes": 7848,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_03/fixed_quota_feasibility.csv"
+    ]
+  },
+  {
+    "target": "DEEP_03/context_selections.csv",
+    "sha256": "d43c69f7a5c6de05095b530e8d411d6d9c3a0e1e43ef01d01eab630eaefa6161",
+    "bytes": 178115,
+    "encoding": "gzip",
+    "sources": [
+      "data/DEEP_03/context_selections.csv.gz"
+    ]
+  },
+  {
+    "target": "DEEP_04/trial_components.csv",
+    "sha256": "ea3eb0a81ca3c30dcbbe48c7892156f7bad143d23a870301881c98c87c145926",
+    "bytes": 1811966,
+    "encoding": "gzip",
+    "sources": [
+      "data/DEEP_04/trial_components.csv.gz"
+    ]
+  },
+  {
+    "target": "DEEP_04/reselected_contexts.csv",
+    "sha256": "fb966111006859ff172a4b3c948694120acb8655de7fe888476eef50a2ba1a1d",
+    "bytes": 54092,
+    "encoding": "gzip",
+    "sources": [
+      "data/DEEP_04/reselected_contexts.csv.gz"
+    ]
+  },
+  {
+    "target": "DEEP_04/component_summary.csv",
+    "sha256": "4cef995e713ca09071772454212ee8fa722722c01eb2c370e770c9ccae52bfe4",
+    "bytes": 928,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_04/component_summary.csv"
+    ]
+  },
+  {
+    "target": "DEEP_04/gain_decomp.csv",
+    "sha256": "add7cadb389d33cde76cace728b9a3b2bef19e98b26f6a18334f29f516067094",
+    "bytes": 886,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_04/gain_decomp.csv"
+    ]
+  },
+  {
+    "target": "DEEP_04/spec_sensitivity.csv",
+    "sha256": "22801c04d659aa0667362c889346e042816da8b005e0b70f615d39b6b24468b5",
+    "bytes": 6581,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_04/spec_sensitivity.csv"
+    ]
+  },
+  {
+    "target": "DEEP_05/r6_test_overlap.csv",
+    "sha256": "74c8ab3330624db4edbae53c7a9ab4e3e627019372786efc29fb7c2df5c98ba5",
+    "bytes": 216,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_05/r6_test_overlap.csv"
+    ]
+  },
+  {
+    "target": "DEEP_05/r6_leave_one_task_out.csv",
+    "sha256": "3a2ef5f4c22904e920d4c207f4927f44f2758ead592dde6adfbd2fa4559c00e2",
+    "bytes": 736,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_05/r6_leave_one_task_out.csv"
+    ]
+  },
+  {
+    "target": "DEEP_05/r6_group_summary.csv",
+    "sha256": "13d0867aeaaf19ff726c980ce6d0adebfba7acddb6d2111bc8ff0c4f94ef3bcf",
+    "bytes": 2151,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_05/r6_group_summary.csv"
+    ]
+  },
+  {
+    "target": "DEEP_05/r6_paired_scenarios.csv",
+    "sha256": "576a8a3bed227ad3ef460dfb90cecda97e5cea1138b17cdc7ae9e9c32cffa28c",
+    "bytes": 84916,
+    "encoding": "gzip",
+    "sources": [
+      "data/DEEP_05/r6_paired_scenarios.csv.gz"
+    ]
+  },
+  {
+    "target": "DEEP_05/r5_class_components.csv",
+    "sha256": "e530525fc90d79e3bf04f491241a76783b1c5604af659e57a0be2b6a454e11c2",
+    "bytes": 5637,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_05/r5_class_components.csv"
+    ]
+  },
+  {
+    "target": "DEEP_05/r6_context_diagnostics.csv",
+    "sha256": "27ca5a40d104474ddf9ea3ec9600fcb2ac24b5d4e2d38bfc8f4d8c74e78003fe",
+    "bytes": 23603,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_05/r6_context_diagnostics.csv"
+    ]
+  },
+  {
+    "target": "DEEP_05/r6_all_quota_phase_margins.csv",
+    "sha256": "3fb2d642b9dacf3bf3089e2247daa84d1ba76088a380ea1e2c4aafd4ebeaa320",
+    "bytes": 139737,
+    "encoding": "gzip",
+    "sources": [
+      "data/DEEP_05/r6_all_quota_phase_margins.csv.gz"
+    ]
+  },
+  {
+    "target": "DEEP_05/r6_missed_oracle_calibration_margins.csv",
+    "sha256": "0aa46bb38f6c4a6f27dc509a5e4a85bb92bc80100046a6ce37f0d26e85fdac5d",
+    "bytes": 8351,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_05/r6_missed_oracle_calibration_margins.csv"
+    ]
+  },
+  {
+    "target": "DEEP_05/r6_class_denominators.csv",
+    "sha256": "0043dad479b304437052297dd566844671a7c1eb6cb5f24750373b2a423a4a9e",
+    "bytes": 14922,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_05/r6_class_denominators.csv"
+    ]
+  },
+  {
+    "target": "DEEP_05/r5_all_strategies.csv",
+    "sha256": "cb5b172dc1bd40a730a81b00fa6e047be063e09072985dd7894150ce107ebcfc",
+    "bytes": 1478,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_05/r5_all_strategies.csv"
+    ]
+  },
+  {
+    "target": "DEEP_06/paired_support_records.csv",
+    "sha256": "d6852b93f10ad4e74b6bed868da66d5662cd682814f04b5e25fdd5ffcb93f5ef",
+    "bytes": 728716,
+    "encoding": "gzip",
+    "sources": [
+      "data/DEEP_06/paired_support_records.csv.gz"
+    ]
+  },
+  {
+    "target": "DEEP_06/r8_abstention_replay.json",
+    "sha256": "51ebffd4a929cdc93fe01434aa9f61a1b3914f10363da0e2fa00fdae2c055206",
+    "bytes": 2247,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_06/r8_abstention_replay.json"
+    ]
+  },
+  {
+    "target": "DEEP_06/r6_support_checks.csv",
+    "sha256": "416c6d970ddfafaa6c8d533792bf67fc15c777c71f44fb2beca29da7a845b5cc",
+    "bytes": 393,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_06/r6_support_checks.csv"
+    ]
+  },
+  {
+    "target": "DEEP_06/other_alert_planning.csv",
+    "sha256": "f838b8ca575b65635438acf41cc985e164a6f5f03c4bfbf6e24af452de495b1a",
+    "bytes": 950,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_06/other_alert_planning.csv"
+    ]
+  },
+  {
+    "target": "DEEP_06/original_planning_replay.csv",
+    "sha256": "7efaf461b6fb2d225fdad5544aafd1983244e2c8434e73e5852e6158f715500e",
+    "bytes": 442,
+    "encoding": "raw",
+    "sources": [
+      "data/DEEP_06/original_planning_replay.csv"
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+check,pass
+eight methods per matched scenario,True
+matched injected fault denominators,True
+query uniqueness and budget,True
+query order contiguous,True
+disjoint train calibration test roles,True
+queries restricted to test,True
+exact utility replay,True
+displacement utility accounting,True
+displacement fault hit accounting,True
+all new task identities,True
+utility nonnegative and bounded by available,True
+coverage domain,True

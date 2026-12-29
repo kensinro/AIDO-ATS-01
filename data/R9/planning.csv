@@ -1,0 +1,9 @@
+constraint,width,assumed_slack,assumed_sd,multiplicity,hoeffding_width_n,hoeffding_joint_power_n,eb_width_n
+moderate,2,0.02,0.1,16,28842,85390,2387
+moderate,2,0.02,0.1,4,21911,73121,1875
+severe,2,0.05,0.1,16,4615,13663,809
+severe,2,0.05,0.1,4,3506,11700,635
+reversal,1.75,0.05,0.1,16,3534,10461,722
+reversal,1.75,0.05,0.1,4,2684,8958,567
+other_alerts,80,0.1,0.2,16,1845863,5464954,12879
+other_alerts,80,0.1,0.2,4,1402249,4679714,10116

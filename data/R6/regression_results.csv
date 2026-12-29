@@ -1,0 +1,12 @@
+check,pass
+five quotas per scenario,True
+matched denominators,True
+20 distinct queries,True
+split roles disjoint,True
+feature hashes disjoint within split,True
+valid query indices,True
+hits bounded,True
+utility bounded,True
+selection rule replay,True
+outer feasibility and delta replay,True
+new task seeds,True
